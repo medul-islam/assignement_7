@@ -102,9 +102,9 @@ class _CardWidgetsState extends State<CardWidgets> {
                         style: ButtonWidgets.ButtonStyle1,
                         child: Text("+",style: AppTextStyle.titleWhite30,)
                     ),
-                    SizedBox(width: 10,),
+                    SizedBox(width: 7,),
                     Text("$counter", style: TextStyle(fontSize: 25),),
-                    SizedBox(width: 10,),
+                    SizedBox(width: 7,),
                     ElevatedButton(
                         onPressed: (){decrement();},
                         style: ButtonWidgets.ButtonStyle1,
